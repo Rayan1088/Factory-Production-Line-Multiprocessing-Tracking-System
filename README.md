@@ -439,6 +439,16 @@ This project is licensed under the MIT License — see the [LICENSE](LICENSE) fi
 - [Kaggle](https://kaggle.com/) — GPU resources for model training
 
 ---
+## 📬 Contact & Support
+
+For questions, technical support, research collaboration, 
+or suggestions regarding this project, feel free to get in touch.
+
+**Developer & Researcher:** Md Rayan
+
+- Email: [Your Email](mrrayan27@gmail.com.com)
+- LinkedIn: [Your LinkedIn Profile](https://www.linkedin.com/in/rayan-rayan-b2019a160/)
+---
 
 <p align="center">
   <b>⭐ Star this repo if you find it useful!</b>
