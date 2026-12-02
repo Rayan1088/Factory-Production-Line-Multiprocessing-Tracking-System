@@ -446,8 +446,8 @@ or suggestions regarding this project, feel free to get in touch.
 
 **Developer & Researcher:** Md Rayan
 
-- Email: [Your Email](mrrayan27@gmail.com.com)
-- LinkedIn: [Your LinkedIn Profile](https://www.linkedin.com/in/rayan-rayan-b2019a160/)
+- Email: [Email](mrrayan27@gmail.com)
+- LinkedIn: [LinkedIn Profile](https://www.linkedin.com/in/rayan-rayan-b2019a160/)
 ---
 
 <p align="center">
